@@ -6,15 +6,39 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 27 Nov 2026 18:40:24 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 21:56:45 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>September 29 Outage Incident Report: What we learnt</title>
-      <link>https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/</link>
-      <description>On September 29, Spotify experienced an outage that disrupted users’ access to the platform The post September 29 Outage Incident Report: What we learnt appeared first on Spotify Engineering.</description>
-      <pubDate>Fri, 27 Nov 2026 14:00:11 GMT</pubDate>
-      <guid isPermaLink="true">https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/</guid>
-      <source>Spotify Engineering</source>
+      <title>Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips</title>
+      <link>https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/</link>
+      <description>This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.</description>
+      <pubDate>Mon, 30 Nov 2026 21:56:41 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/</guid>
+      <source>Google Developers</source>
+    </item>
+    <item>
+      <title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
+      <link>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
+      <description>How Copilot code review combines independent AI reviewers to find more bugs with less noise The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.</description>
+      <pubDate>Mon, 30 Nov 2026 17:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
+      <source>GitHub Blog</source>
+    </item>
+    <item>
+      <title>How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet</title>
+      <link>https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4</link>
+      <description>Each pixel also needs enough bit depth, dynamic range, and color information to survive compositing, color grading, and HDR finishing.GlowNet is an image and video enhancement model that helps us meet those real production needs To the best of our knowledge, GlowNet was the first video model ever to produce production-grade, scene-referred HDR.GlowNet converts low-fidelity SDR images and video into high-fidelity, wide-color-gamut, scene-referred data At EV-3 (bottom), GlowNet produces scene-referred values that extend dynamic range and color gamut beyond display-referred HDR methods while better preserving detail</description>
+      <pubDate>Mon, 30 Nov 2026 17:01:05 GMT</pubDate>
+      <guid isPermaLink="true">https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4</guid>
+      <source>Netflix TechBlog</source>
+    </item>
+    <item>
+      <title>Private vulnerability reporting is reshaping open source security on GitHub</title>
+      <link>https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
+      <description>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.</description>
+      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
+      <source>GitHub Blog</source>
     </item>
   </channel>
 </rss>
