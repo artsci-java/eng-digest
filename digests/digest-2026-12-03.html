@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engineering Daily Digest – 2026-12-03</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 20px;
+        }
+
+        .stat-item {
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .stat-item strong {
+            color: #667eea;
+            font-size: 1.5em;
+        }
+
+        main {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .source-section {
+            margin-bottom: 50px;
+        }
+
+        .source-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .source-name {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .articles {
+            display: grid;
+            gap: 25px;
+        }
+
+        .article-card {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 25px;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .article-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+
+        .article-header {
+            margin-bottom: 15px;
+        }
+
+        .article-number {
+            color: #667eea;
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-right: 8px;
+        }
+
+        .article-title {
+            font-size: 1.4em;
+            margin-bottom: 10px;
+        }
+
+        .article-title a {
+            color: #333;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+
+        .article-title a:hover {
+            color: #667eea;
+        }
+
+        .article-date {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .article-summary {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .keywords {
+            margin-bottom: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .keyword {
+            background: #e0e7ff;
+            color: #4c51bf;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+
+        .read-more {
+            display: inline-block;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        .read-more:hover {
+            color: #764ba2;
+        }
+
+        footer {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            margin-top: 30px;
+            text-align: center;
+            color: #666;
+        }
+
+        footer strong {
+            color: #667eea;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            header, main, footer {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .stats {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .source-name {
+                font-size: 1.5em;
+            }
+
+            .article-title {
+                font-size: 1.2em;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+
+    <header>
+        <h1>Engineering Daily Digest</h1>
+        <p class="subtitle">2026-12-03</p>
+        <div class="stats">
+            <span class="stat-item"><strong>10</strong> articles</span>
+            <span class="stat-item"><strong>6</strong> sources</span>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="source-section">
+            <h2 class="source-name">AWS News</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/" target="_blank" rel="noopener noreferrer">
+                                AWS helps agents do more with your data
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-02 16:31</p>
+                    <p class="article-summary">New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.</p>
+                    
+                    <a href="https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Cloudflare Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://blog.cloudflare.com/varlock-joins-cloudflare/" target="_blank" rel="noopener noreferrer">
+                                Varlock is joining Cloudflare
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-02 14:00</p>
+                    <p class="article-summary">Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables Together, we are building open standards to protect secrets across local development, production, and AI workflows.</p>
+                    
+                    <a href="https://blog.cloudflare.com/varlock-joins-cloudflare/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">GitHub Blog</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" target="_blank" rel="noopener noreferrer">
+                                How do you build securely when AI is writing more of the code?
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-02 18:30</p>
+                    <p class="article-summary">AI writes more code, faster, but security still needs your judgment See how GitHub combines static and AI-powered security analysis, right where you work The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.</p>
+                    
+                    <a href="https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/" target="_blank" rel="noopener noreferrer">
+                                How to choose the next safe step in application modernization
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-11-25 15:00</p>
+                    <p class="article-summary">Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.</p>
+                    
+                    <a href="https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">3.</span>
+                            <a href="https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/" target="_blank" rel="noopener noreferrer">
+                                These are the gifts developers will actually want
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-11-24 16:00</p>
+                    <p class="article-summary">The developer you’re shopping for hasn’t shared their holiday wish list with you yet Check out these gifts, plus our Black Friday discount all week long The post These are the gifts developers will actually want appeared first on The GitHub Blog.</p>
+                    
+                    <a href="https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Google Developers</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/" target="_blank" rel="noopener noreferrer">
+                                How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-03 10:57</p>
+                    <p class="article-summary">PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.</p>
+                    
+                    <a href="https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/" target="_blank" rel="noopener noreferrer">
+                                Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-03 10:57</p>
+                    <p class="article-summary">This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.</p>
+                    
+                    <a href="https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Shopify Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://shopify.engineering/bfcm-skate-game" target="_blank" rel="noopener noreferrer">
+                                Inside Shopify’s 2026 BFCM skate game
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-02 16:22</p>
+                    <p class="article-summary">We built a skate park around Shopify’s BFCM globe Here’s how we squeezed a multiplayer browser game into less than 20 MB.</p>
+                    
+                    <a href="https://shopify.engineering/bfcm-skate-game" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">2.</span>
+                            <a href="https://shopify.engineering/treewalker" target="_blank" rel="noopener noreferrer">
+                                TreeWalker: Avoiding redundant work across rows and trees
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-02 14:22</p>
+                    <p class="article-summary">Our open-source Rust inference engine scored Shopify's delivery model nearly 4x faster than our current evaluator.</p>
+                    
+                    <a href="https://shopify.engineering/treewalker" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+        <section class="source-section">
+            <h2 class="source-name">Stripe Engineering</h2>
+            <div class="articles">
+
+
+                <article class="article-card">
+                    <div class="article-header">
+                        <h3 class="article-title">
+                            <span class="article-number">1.</span>
+                            <a href="https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program" target="_blank" rel="noopener noreferrer">
+                                Launch global cards faster with Stripe’s managed stablecoin card program
+                            </a>
+                        </h3>
+                    </div>
+                    <p class="article-date">📅 2026-12-02 00:00</p>
+                    <p class="article-summary">Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.</p>
+                    
+                    <a href="https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program" class="read-more" target="_blank" rel="noopener noreferrer">
+                        Read Full Article →
+                    </a>
+                </article>
+
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer>
+        <p>Generated on 2026-12-03 10:57:48</p>
+        <p>Powered by <strong>Eng Digest</strong> - No AI, Pure Algorithms</p>
+    </footer>
+
+
+</div>
+</body>
+</html>

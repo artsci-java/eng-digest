@@ -6,70 +6,86 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 02 Dec 2026 06:31:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:57:48 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>Shipping WebMCP tools in storefronts and Checkout</title>
-      <link>https://shopify.engineering/webmcp</link>
-      <description>What we learned deploying these tools at scale, the hurdles we hit, and the changes we propose for better agentic experiences.</description>
-      <pubDate>Tue, 01 Dec 2026 18:39:38 GMT</pubDate>
-      <guid isPermaLink="true">https://shopify.engineering/webmcp</guid>
+      <title>How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button</title>
+      <link>https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</link>
+      <description>PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.</description>
+      <pubDate>Thu, 03 Dec 2026 10:57:46 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</guid>
+      <source>Google Developers</source>
+    </item>
+    <item>
+      <title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
+      <link>https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</link>
+      <description>This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.</description>
+      <pubDate>Thu, 03 Dec 2026 10:57:46 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</guid>
+      <source>Google Developers</source>
+    </item>
+    <item>
+      <title>How do you build securely when AI is writing more of the code?</title>
+      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
+      <description>AI writes more code, faster, but security still needs your judgment See how GitHub combines static and AI-powered security analysis, right where you work The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.</description>
+      <pubDate>Wed, 02 Dec 2026 18:30:34 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
+      <source>GitHub Blog</source>
+    </item>
+    <item>
+      <title>AWS helps agents do more with your data</title>
+      <link>https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</link>
+      <description>New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.</description>
+      <pubDate>Wed, 02 Dec 2026 16:31:02 GMT</pubDate>
+      <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</guid>
+      <source>AWS News</source>
+    </item>
+    <item>
+      <title>Inside Shopify’s 2026 BFCM skate game</title>
+      <link>https://shopify.engineering/bfcm-skate-game</link>
+      <description>We built a skate park around Shopify’s BFCM globe Here’s how we squeezed a multiplayer browser game into less than 20 MB.</description>
+      <pubDate>Wed, 02 Dec 2026 16:22:01 GMT</pubDate>
+      <guid isPermaLink="true">https://shopify.engineering/bfcm-skate-game</guid>
       <source>Shopify Engineering</source>
     </item>
     <item>
-      <title>AWS builds for more ambitious agents</title>
-      <link>https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</link>
-      <description>At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.</description>
-      <pubDate>Tue, 01 Dec 2026 17:52:24 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/</guid>
-      <source>AWS News</source>
+      <title>TreeWalker: Avoiding redundant work across rows and trees</title>
+      <link>https://shopify.engineering/treewalker</link>
+      <description>Our open-source Rust inference engine scored Shopify's delivery model nearly 4x faster than our current evaluator.</description>
+      <pubDate>Wed, 02 Dec 2026 14:22:05 GMT</pubDate>
+      <guid isPermaLink="true">https://shopify.engineering/treewalker</guid>
+      <source>Shopify Engineering</source>
     </item>
     <item>
-      <title>AWS is making a higher standard of security possible</title>
-      <link>https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/</link>
-      <description>At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping security teams use AI to set a higher standard of security.</description>
-      <pubDate>Tue, 01 Dec 2026 16:32:44 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/</guid>
-      <source>AWS News</source>
-    </item>
-    <item>
-      <title>AWS builds new paths from idea to app for developers</title>
-      <link>https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/</link>
-      <description>AWS makes it easier for developers and their coding agents to go from idea to app, with the new AWS Amplify for modern web app deployment, shared Kiro Crew for teams, AWS Emulator, Lambda Web Functions, and more.</description>
-      <pubDate>Tue, 01 Dec 2026 03:30:48 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/</guid>
-      <source>AWS News</source>
-    </item>
-    <item>
-      <title>Post-quantum cryptography is still safe</title>
-      <link>https://blog.cloudflare.com/pq-is-still-safe/</link>
-      <description>Anthropic published new math on the lattice problems behind post-quantum cryptography The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy Your encrypted data and Internet connections are still safe</description>
-      <pubDate>Tue, 01 Dec 2026 01:04:14 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/pq-is-still-safe/</guid>
+      <title>Varlock is joining Cloudflare</title>
+      <link>https://blog.cloudflare.com/varlock-joins-cloudflare/</link>
+      <description>Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables Together, we are building open standards to protect secrets across local development, production, and AI workflows.</description>
+      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/varlock-joins-cloudflare/</guid>
       <source>Cloudflare Engineering</source>
     </item>
     <item>
-      <title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</link>
-      <description>How Copilot code review combines independent AI reviewers to find more bugs with less noise The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.</description>
-      <pubDate>Mon, 30 Nov 2026 17:30:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/</guid>
+      <title>Launch global cards faster with Stripe’s managed stablecoin card program</title>
+      <link>https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program</link>
+      <description>Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.</description>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program</guid>
+      <source>Stripe Engineering</source>
+    </item>
+    <item>
+      <title>How to choose the next safe step in application modernization</title>
+      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
+      <description>Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.</description>
+      <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
       <source>GitHub Blog</source>
     </item>
     <item>
-      <title>Private vulnerability reporting is reshaping open source security on GitHub</title>
-      <link>https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</link>
-      <description>More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead The post Private vulnerability reporting is reshaping open source security on GitHub appeared first on The GitHub Blog.</description>
-      <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/</guid>
-      <source>GitHub Blog</source>
-    </item>
-    <item>
-      <title>Art of play in the age of AI</title>
-      <link>https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/</link>
-      <description>Now that code ships faster than ever, you have more time to spend on projects just for the fun of it Here’s what we can learn through that process as developers The post Art of play in the age of AI appeared first on The GitHub Blog.</description>
-      <pubDate>Wed, 25 Nov 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/</guid>
+      <title>These are the gifts developers will actually want</title>
+      <link>https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/</link>
+      <description>The developer you’re shopping for hasn’t shared their holiday wish list with you yet Check out these gifts, plus our Black Friday discount all week long The post These are the gifts developers will actually want appeared first on The GitHub Blog.</description>
+      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/</guid>
       <source>GitHub Blog</source>
     </item>
   </channel>
