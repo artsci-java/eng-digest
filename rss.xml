@@ -6,86 +6,86 @@
     <description>Daily digest of engineering blog posts from top tech companies</description>
     <language>en-us</language>
     <atom:link href="https://systemcraftlab.com/rss.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 03 Dec 2026 10:57:48 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:42:11 GMT</lastBuildDate>
     <generator>Eng Digest</generator>
     <item>
-      <title>How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button</title>
-      <link>https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</link>
-      <description>PayerMax achieved a 6.3% increase in checkout conversion and a 3.8% lift in Payment Success Rate by integrating Google Pay's dynamic button API The component automatically handles saved card previews, localization, and Material 3 theming, eliminating the need to manually maintain static image assets and translation files Developers can implement the feature seamlessly on Android using Jetpack Compose or on the Web via open-source wrappers.</description>
-      <pubDate>Thu, 03 Dec 2026 10:57:46 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button/</guid>
+      <title>Bringing Google Antigravity to Your Eclipse IDE!</title>
+      <link>https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/</link>
+      <description>Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.</description>
+      <pubDate>Fri, 04 Dec 2026 17:42:09 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/</guid>
       <source>Google Developers</source>
     </item>
     <item>
-      <title>Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance</title>
-      <link>https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</link>
-      <description>This blog post details how Google Cloud successfully benchmarked DeepSeek-V3 671B pretraining across up to 8,192 Ironwood (TPU7x) chips It explains the introduction of batch-split scheduling to hide communication under compute and highlights optimizations for high-bandwidth memory (HBM) capacity, HBM bandwidth, and TensorCore efficiency to achieve peak performance.</description>
-      <pubDate>Thu, 03 Dec 2026 10:57:46 GMT</pubDate>
-      <guid isPermaLink="true">https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/</guid>
+      <title>Catch token misuse with Agent Anomaly Detection</title>
+      <link>https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/</link>
+      <description>This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.</description>
+      <pubDate>Fri, 04 Dec 2026 17:42:09 GMT</pubDate>
+      <guid isPermaLink="true">https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/</guid>
       <source>Google Developers</source>
     </item>
     <item>
-      <title>How do you build securely when AI is writing more of the code?</title>
-      <link>https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</link>
-      <description>AI writes more code, faster, but security still needs your judgment See how GitHub combines static and AI-powered security analysis, right where you work The post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.</description>
-      <pubDate>Wed, 02 Dec 2026 18:30:34 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/</guid>
-      <source>GitHub Blog</source>
-    </item>
-    <item>
-      <title>AWS helps agents do more with your data</title>
-      <link>https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</link>
-      <description>New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.</description>
-      <pubDate>Wed, 02 Dec 2026 16:31:02 GMT</pubDate>
-      <guid isPermaLink="true">https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/</guid>
-      <source>AWS News</source>
-    </item>
-    <item>
-      <title>Inside Shopify’s 2026 BFCM skate game</title>
-      <link>https://shopify.engineering/bfcm-skate-game</link>
-      <description>We built a skate park around Shopify’s BFCM globe Here’s how we squeezed a multiplayer browser game into less than 20 MB.</description>
-      <pubDate>Wed, 02 Dec 2026 16:22:01 GMT</pubDate>
-      <guid isPermaLink="true">https://shopify.engineering/bfcm-skate-game</guid>
+      <title>Inside Shopify's BFCM war room</title>
+      <link>https://shopify.engineering/bfcm-war-room</link>
+      <description>A glimpse at the people and infrastructure behind 13.1 million requests per second and $18.1 billion in merchant sales during BFCM ’26.</description>
+      <pubDate>Fri, 04 Dec 2026 16:25:40 GMT</pubDate>
+      <guid isPermaLink="true">https://shopify.engineering/bfcm-war-room</guid>
       <source>Shopify Engineering</source>
     </item>
     <item>
-      <title>TreeWalker: Avoiding redundant work across rows and trees</title>
-      <link>https://shopify.engineering/treewalker</link>
-      <description>Our open-source Rust inference engine scored Shopify's delivery model nearly 4x faster than our current evaluator.</description>
-      <pubDate>Wed, 02 Dec 2026 14:22:05 GMT</pubDate>
-      <guid isPermaLink="true">https://shopify.engineering/treewalker</guid>
+      <title>Product option standardization: Making product choices clear to AI</title>
+      <link>https://shopify.engineering/option-standardization</link>
+      <description>“Color,” “Colour,” or “Style”: How Shopify uses LLMs to reconcile product options and recover missing choices for AI shopping.</description>
+      <pubDate>Fri, 04 Dec 2026 13:51:58 GMT</pubDate>
+      <guid isPermaLink="true">https://shopify.engineering/option-standardization</guid>
       <source>Shopify Engineering</source>
     </item>
     <item>
-      <title>Varlock is joining Cloudflare</title>
-      <link>https://blog.cloudflare.com/varlock-joins-cloudflare/</link>
-      <description>Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables Together, we are building open standards to protect secrets across local development, production, and AI workflows.</description>
-      <pubDate>Wed, 02 Dec 2026 14:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.cloudflare.com/varlock-joins-cloudflare/</guid>
+      <title>Project Quantum Leap: Cloudflare will be fully post-quantum in 2027</title>
+      <link>https://blog.cloudflare.com/project-quantum-leap/</link>
+      <description>Cloudflare spent almost a decade helping push the industry to post-quantum cryptography Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.</description>
+      <pubDate>Thu, 03 Dec 2026 12:13:29 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.cloudflare.com/project-quantum-leap/</guid>
       <source>Cloudflare Engineering</source>
     </item>
     <item>
-      <title>Launch global cards faster with Stripe’s managed stablecoin card program</title>
-      <link>https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program</link>
-      <description>Today, we’re introducing a managed stablecoin card program that gives businesses a faster, simpler way to offer branded virtual cards linked to their customers’ stablecoin balances.</description>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program</guid>
+      <title>Securing internet commerce with post-quantum cryptography (PQC)</title>
+      <link>https://stripe.com/blog/pqc</link>
+      <description>To balance the urgency of PQC migration with the reliability Stripe users expect, we’re accelerating our rollout of PQC support over the coming weeks Stripe expects to support post-quantum key exchange algorithms for compatible clients across our customer-facing dashboard and API by December 31, 2026.</description>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://stripe.com/blog/pqc</guid>
       <source>Stripe Engineering</source>
     </item>
     <item>
-      <title>How to choose the next safe step in application modernization</title>
-      <link>https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</link>
-      <description>Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.</description>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/</guid>
+      <title>Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L</title>
+      <link>https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</link>
+      <description>We used AI to take a sharper measure of the safety margin of AEGIS-128L, a fast industry-standard cipher We beat the best published cryptanalysis results on two distinct fronts: Our attacks went further into the cipher than earlier published work, and they needed only a tiny fraction of the data The post Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L appeared first on Engineering at Meta.</description>
+      <pubDate>Wed, 02 Dec 2026 18:00:15 GMT</pubDate>
+      <guid isPermaLink="true">https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/</guid>
+      <source>Meta Engineering</source>
+    </item>
+    <item>
+      <title>The best things in open source are built together</title>
+      <link>https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/</link>
+      <description>Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion The post The best things in open source are built together appeared first on The GitHub Blog.</description>
+      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/</guid>
       <source>GitHub Blog</source>
     </item>
     <item>
-      <title>These are the gifts developers will actually want</title>
-      <link>https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/</link>
-      <description>The developer you’re shopping for hasn’t shared their holiday wish list with you yet Check out these gifts, plus our Black Friday discount all week long The post These are the gifts developers will actually want appeared first on The GitHub Blog.</description>
-      <pubDate>Tue, 24 Nov 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/</guid>
+      <title>Maintainers don’t need more AI bug reports. They need fixes.</title>
+      <link>https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</link>
+      <description>In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects The post Maintainers don’t need more AI bug reports They need fixes. appeared first on The GitHub Blog.</description>
+      <pubDate>Tue, 17 Nov 2026 18:29:29 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/</guid>
+      <source>GitHub Blog</source>
+    </item>
+    <item>
+      <title>Building the Agent Host Protocol for sessions that continue across devices</title>
+      <link>https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/</link>
+      <description>Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.</description>
+      <pubDate>Tue, 17 Nov 2026 18:20:40 GMT</pubDate>
+      <guid isPermaLink="true">https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/</guid>
       <source>GitHub Blog</source>
     </item>
   </channel>
